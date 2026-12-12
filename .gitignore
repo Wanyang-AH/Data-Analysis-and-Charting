@@ -1,0 +1,6 @@
+/data/raw/
+/data/pafa_study.csv
+__pycache__/
+.venv/
+*.docx
+*.ai

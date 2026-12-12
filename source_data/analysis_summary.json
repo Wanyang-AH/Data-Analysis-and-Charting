@@ -1,0 +1,17 @@
+{
+  "versions": {
+    "python": "3.12.8",
+    "numpy": "2.2.6",
+    "pandas": "2.2.3",
+    "scipy": "1.15.3",
+    "matplotlib": "3.10.3"
+  },
+  "bootstrap": 20000,
+  "all_paired_directions": {
+    "G<V": 236,
+    "G>V": 172,
+    "tie": 17,
+    "unknown": 4
+  },
+  "pca_sites": 398
+}
